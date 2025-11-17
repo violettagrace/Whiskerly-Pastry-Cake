@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <!-- Mengatur encoding karakter agar simbol & huruf tampil dengan benar -->
+    <meta charset="utf-8">
+
+    <!-- Mengatur tampilan agar responsif di perangkat mobile -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Judul halaman yang tampil di tab browser -->
+    <title>WHISKERLY</title>
+
+    <!-- Menghubungkan file CSS eksternal (style.css) -->
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER digunakan untuk menampung bagian kepala dari suatu halaman atau bagian tertentu. -->
+<header class="halamanlogo-navigasi">
+
+    <!-- Bagian logo toko -->
+    <div class="halamanlogo">
+        <img src="logo WHISKERLY.jpg" alt="Whiskerly Logo"> <!-- Logo bisnis -->
+        <h5>WHISKERLY<br>Pastry & Cake</h5> <!-- Nama brand -->
+    </div>
+
+    <!-- Navigasi menu utama -->
+    <nav>
+        <div class="navigasi">
+            <ul>
+                <!-- Dropdown menu Products -->
+                <li>
+                    <a href="#produk">Products <span class="arrow">&#9662;</span></a> <!-- Panah ▼ -->
+                    <ul class="dropdown-products">
+
+                        <!-- Link menuju bagian Best Seller -->
+                        <li><a href="#bestseller">Best Seller</a></li>
+
+                        <!-- Link menuju bagian Pastry -->
+                        <li><a href="#pastry">Pastry</a></li>
+
+                        <!-- Link menuju bagian Cakes -->
+                        <li><a href="#cakes">Cakes</a></li>
+                    </ul>
+                </li>
+
+                <!-- Link menuju About Us -->
+                <li><a href="#aboutus">About Us</a></li>
+
+                <!-- Link menuju Order Now -->
+                <li><a href="#ordernow">Order Now</a></li>
+
+                <!-- Link menuju Contact -->
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+</header>
+
+<!-- MAIN CONTENT -->
+<article>
+
+    <!-- Section slide (background image diatur dari CSS) -->
+    <section class="slide-gambar"></section>
+
+    <!-- PRODUCTS INTRO -->
+    <div class="halamansatu" id="produk">
+
+        <!-- Gambar pendukung penjelasan produk -->
+        <div class="page1">
+            <img src="cakeshop.jpg" alt="Cake Shop"> <!-- Ilustrasi toko -->
+        </div>
+
+        <!-- Paragraf pembuka tentang produk Whiskerly -->
+        <div class="page2">
+            <p>
+                Whiskerly offers a variety of premium cakes made with fresh,
+                high-quality ingredients. Homemade with the best flavor in every bite.
+            </p>
+        </div>
+    </div>
+
+    <!-- ======================= BEST SELLER ======================= -->
+    <div class="halaman-produk" id="bestseller">
+
+        <!-- Judul kategori -->
+        <h2>Best Seller</h2>
+
+        <!-- Container untuk tiga produk best seller -->
+        <div class="produk-container">
+
+            <!-- Kartu produk 1 -->
+            <div class="produk-card">
+                <img src="chocolatelavacake.png" alt="Chocolate Lava Cake"> <!-- Foto produk -->
+                <h3>Chocolate Lava Cake Rp 25.000</h3> <!-- Nama & harga -->
+            </div>
+
+            <!-- Kartu produk 2 -->
+            <div class="produk-card">
+                <img src="cheesecake.png" alt="Cheesecake">
+                <h3>Cheesecake Rp 30.000</h3>
+            </div>
+
+            <!-- Kartu produk 3 -->
+            <div class="produk-card">
+                <img src="strawberryshortcake.png" alt="Strawberry Shortcake">
+                <h3>Strawberry Shortcake Rp 28.000</h3>
+            </div>
+
+        </div> <!-- Penutup produk-container -->
+    </div> <!-- Penutup halaman Best Seller -->
+
+     <!-- PASTRY SECTION -->
+    <!-- Bagian khusus untuk menampilkan produk kategori Pastry -->
+    <div class="halaman-produk" id="pastry">
+        <!-- Judul kategori -->
+        <h2>Pastry</h2>
+
+        <!-- Container utama kartu produk -->
+        <div class="produk-container">
+
+            <!-- Card produk -->
+            <div class="produk-card">
+                <!-- Gambar produk -->
+                <img src="chouxpastry.png" alt="Choux Pastry">
+                <!-- Nama + Harga produk -->
+                <h3>Choux Pastry Rp 18.000</h3>
+            </div>
+
+            <div class="produk-card">
+                <img src="eggtart.png" alt="Egg Tart">
+                <h3>Egg Tart Rp 12.000</h3>
+            </div>
+
+            <div class="produk-card">
+                <img src="strawberrycroissant.png" alt="Strawberry Croissant">
+                <h3>Strawberry Croissant Rp 22.000</h3>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- CAKES SECTION -->
+    <!-- Bagian khusus untuk kategori Cakes -->
+    <div class="halaman-produk" id="cakes">
+        <h2>Cakes</h2>
+
+        <div class="produk-container">
+
+            <div class="produk-card">
+                <img src="carrotcake.png" alt="Carrot Cake">
+                <h3>Carrot Cake Rp 27.000</h3>
+            </div>
+
+            <div class="produk-card">
+                <img src="oreocheesecake.png" alt="Oreo Cheesecake">
+                <h3>Oreo Cheesecake Rp 32.000</h3>
+            </div>
+
+            <div class="produk-card">
+                <img src="strawberrymatchacake.png" alt="Matcha Strawberry Cake">
+                <h3>Matcha Strawberry Cake Rp 35.000</h3>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ABOUT US SECTION -->
+    <!-- Bagian untuk menjelaskan sejarah / info tentang toko -->
+    <div class="halamandua" id="aboutus">
+
+        <!-- Kolom kiri berisi gambar dekorasi atau sejarah -->
+        <div class="page1">
+            <img src="cakehistory.jpg" alt="Cake History">
+        </div>
+
+        <!-- Kolom kanan berisi paragraf penjelasan "About Us" -->
+        <div class="page2">
+            <p>
+                Whiskerly is a homemade cake shop established in 2018. Since the very beginning, we have been committed to providing a truly sweet and memorable experience for every customer. Our cakes and pastries are crafted using only fresh, high-quality ingredients, ensuring that every bite captures the perfect balance of flavor and texture. Each product is handmade with exceptional care, focusing not only on taste but also on detail, consistency, and presentation. Over the years, Whiskerly has grown from a small home kitchen into a trusted destination for dessert lovers. We believe that every dessert tells a story, one made with passion, patience, and creativity. Whether it’s cakes for birthdays, hampers for special celebrations, or daily treats to brighten your day, our goal is to deliver desserts that bring comfort, joy, and unforgettable sweetness to your moments.
+            </p>
+        </div>
+
+    </div>
+
+    <!-- ORDER NOW + PAYMENT SECTION -->
+    <!-- Bagian untuk customer melakukan pemesanan -->
+    <div class="halamantiga" id="ordernow">
+
+        <!-- Kontainer 2 kolom: gambar + form order -->
+        <div class="order-container">
+
+            <!-- Kolom kiri berisi gambar ilustrasi pembelian -->
+            <div class="order-img">
+                <img src="buy.png" alt="Buy">
+            </div>
+
+            <!-- Kolom kanan berisi form pemesanan -->
+            <div class="order-content">
+
+                <!-- Kalimat promosi/ajak order -->
+                <p class="order-text">
+                    Order your favorite cake now! Pre-orders are available for birthdays, hampers, and dessert boxes.
+                </p>
+
+                <!-- Kotak pembayaran -->
+                <div class="halamanpayment merged">
+
+                    <div class="payment-box">
+
+                        <!-- Dropdown multiple untuk memilih lebih dari 1 menu -->
+                        <!-- Value = harga untuk perhitungan otomatis -->
+                        <label>Select Menu:</label>
+                        <select id="menu" multiple size="6">
+                            <option value="25000">Chocolate Lava Cake – Rp 25.000</option>
+                            <option value="30000">Cheesecake – Rp 30.000</option>
+                            <option value="28000">Strawberry Shortcake – Rp 28.000</option>
+                            <option value="18000">Choux Pastry – Rp 18.000</option>
+                            <option value="12000">Egg Tart – Rp 12.000</option>
+                            <option value="22000">Strawberry Croissant – Rp 22.000</option>
+                            <option value="27000">Carrot Cake – Rp 27.000</option>
+                            <option value="32000">Oreo Cheesecake – Rp 32.000</option>
+                            <option value="35000">Matcha Strawberry Cake – Rp 35.000</option>
+                        </select>
+
+                        <!-- Input jumlah pembelian -->
+                        <label>Quantity (per menu):</label>
+                        <input type="number" id="qty" placeholder="ex: 2" min="1">
+
+                        <!-- Tempat menulis catatan tambahan -->
+                        <label>Additional Notes:</label>
+                        <textarea id="notes" placeholder="ex: extra topping, birthday candle"></textarea>
+
+                        <!-- Tombol untuk menghitung total pembayaran -->
+                        <!-- Akan memanggil fungsi JS hitungTotal() dari script.js -->
+                        <button onclick="hitungTotal()">Calculate Total</button>
+
+                        <!-- Total harga yang akan muncul setelah dihitung -->
+                        <div class="hasil">
+                            <p>Total: <span id="total">Rp 0</span></p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- CONTACT SECTION -->
+    <!-- Bagian untuk menampilkan kontak sosial media -->
+    <div class="halamanempat" id="contact">
+        <p>
+            <!-- Icon dan teks informasi kontak -->
+            <img src="whatsapp.jpg" class="icon-small"> WhatsApp: 0812-3456-7891<br>
+            <img src="instagram.jpg" class="icon-small"> Instagram: @whiskerly.bakery<br>
+            <img src="facebook.jpg" class="icon-small"> Facebook: Whiskerly Pastry & Cake
+        </p>
+    </div>
+
+</article>
+
+<!-- FOOTER -->
+<!-- Informasi hak cipta -->
+<footer>
+    <p>© Violetta XI.5 33</p>
+</footer>
+
+<!-- Menghubungkan file JavaScript eksternal -->
+<!-- Semua fungsi seperti hitungTotal() ada di script.js -->
+<script src="script.js"></script>
+
+</body>
+</html>

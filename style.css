@@ -1,0 +1,376 @@
+/* Reset semua elemen: menghilangkan padding & margin default browser, serta menggunakan box-sizing agar width/height menghitung border */
+*{
+    padding: 0; /* jarak bagian dalam elemen = 0px */
+    margin: 0; /* jarak luar elemen = 0px */
+    box-sizing: border-box; /* memastikan ukuran elemen termasuk padding & border */
+}
+
+html{
+    scroll-behavior: smooth; /* membuat efek scroll halus */
+}
+
+body{
+    background-color: #fff8f5; /* warna latar belakang halaman */
+    font-family: "Poppins", sans-serif; /* jenis font utama */
+    color: #3b1f0e; /* warna teks utama */
+    letter-spacing: .3px; /* jarak antar huruf 0.3px */
+}
+
+.halamanlogo{
+    display: flex; /* mengatur elemen menjadi flexbox */
+    align-items: center; /* mensejajarkan elemen secara vertikal ke tengah */
+    gap: 12px; /* jarak antar elemen sebesar 12px */
+    padding: 12px; /* ruang dalam elemen 12px */
+}
+
+.halamanlogo img{
+    width: 75px; /* lebar gambar = 75px */
+    height: 75px; /* tinggi gambar = 75px */
+    border-radius: 12px; /* lengkungan sudut 12px */
+    object-fit: cover; /* gambar mengisi area tanpa distorsi */
+}
+
+.halamanlogo h5{
+    font-family: "Playfair Display", serif; /* gaya font elegan */
+    color: #b23232; /* warna teks merah kecoklatan */
+    font-size: 21px; /* ukuran teks 21px */
+    font-weight: 600; /* ketebalan teks semi-bold */
+    line-height: 1.2; /* tinggi baris 1.2 kali ukuran font */
+}
+
+.halamanlogo-navigasi{
+    display: flex; /* membuat layout horizontal */
+    justify-content: space-between; /* menyebar elemen kiri dan kanan */
+    align-items: center; /* pusat vertikal */
+    background-color: white; /* warna latar putih */
+    position: sticky; /* navbar menempel saat discroll */
+    top: 0; /* posisi sticky di bagian atas */
+    z-index: 1000; /* prioritas tumpukan tertinggi */
+    padding: 12px 30px; /* padding atas-bawah 12px, kiri-kanan 30px */
+    box-shadow: 0px 3px 10px rgba(0,0,0,0.1); /* bayangan bawah */
+}
+
+/* NAVIGATION */
+nav ul{
+    display: flex; /* membuat list menu sejajar */
+    list-style: none; /* menghilangkan bullet list */
+    gap: 25px; /* jarak antar li = 25px */
+    font-size: 16px; /* ukuran dasar 16px */
+    padding-right: 20px; /* padding kanan 20px */
+}
+
+nav ul li a{
+    text-decoration: none; /* menghilangkan garis bawah */
+    color: #3b1f0e; /* warna coklat tua */
+    transition: 0.3s ease; /* transisi hover halus */
+    font-weight: 500; /* ketebalan medium */
+    font-family: "Playfair Display", serif; /* font elegan */
+    font-size: 17px; /* ukuran teks 17px */
+}
+
+nav ul li a:hover{
+    color: #ff914d; /* berubah jadi oranye saat hover */
+}
+
+/* DROPDOWN MENU */
+.dropdown-products{
+    display: none; /* disembunyikan default */
+    position: absolute; /* kotak dropdown mengambang */
+    top: 55px; /* muncul 55px dari atas li */
+    background-color: #ffffff; /* warna dasar putih */
+    padding: 12px 0; /* ruang dalam vertical 12px */
+    min-width: 180px; /* lebar minimal 180px */
+    border-radius: 12px; /* sudut melengkung 12px */
+    box-shadow: 0px 6px 18px rgba(0,0,0,0.15); /* bayangan */
+    animation: fade .3s ease; /* animasi fade */
+    z-index: 1000; /* muncul di depan */
+}
+
+@keyframes fade {
+    from {opacity: 0; transform: translateY(-15px);} /* mulai transparan & naik 15px */
+    to {opacity: 1; transform: translateY(0);} /* berakhir normal */
+}
+
+.navigasi ul li:hover .dropdown-products{
+    display: block; /* dropdown muncul saat hover */
+}
+
+.dropdown-products li{
+    padding: 12px 20px; /* padding atas-bawah 12px, kiri-kanan 20px */
+    transition: 0.25s ease; /* transisi saat hover */
+}
+
+.dropdown-products li:hover{
+    background-color: #ffeede; /* latar menjadi peach muda */
+    color: #ff914d; /* teks oranye */
+}
+
+.arrow{
+    font-size: 0.8em; /* ukuran panah kecil */
+    margin-left: 5px; /* jarak kiri panah 5px */
+    transition: transform 0.3s ease; /* animasi rotasi */
+}
+
+.navigasi ul li:hover .arrow{
+    transform: rotate(180deg); /* panah berputar 180° */
+}
+
+/* SLIDE GAMBAR */
+.slide-gambar{
+    width: 100%; /* memenuhi lebar layar */
+    height: 650px; /* tinggi area slide = 650px */
+    background-image: url("manycake.jpg"); /* gambar awal */
+    background-size: cover; /* menutupi area tanpa distorsi */
+    background-position: center; /* posisi tengah gambar */
+    animation: slide 15s infinite ease-in-out; /* pergantian gambar tiap 15s */
+    border-radius: 0 0 25px 25px; /* sudut bawah membulat 25px */
+}
+
+@keyframes slide{
+    0%{ background-image: url("manypastry.jpg"); }
+    33%{ background-image: url("manycake.jpg"); }
+    77%{ background-image: url("cakeshop2.jpg"); }
+}
+
+/* HALAMAN SATU – INTRO */
+.halamansatu{
+    width: 100%; /* lebar penuh */
+    height: 650px; /* tinggi halaman 650px */
+    display: flex; /* layout dua kolom */
+    background: linear-gradient(to right, #ffe7db, #fffaf7); /* gradasi warna lembut */
+    padding: 40px 0; /* padding atas-bawah 40px */
+}
+
+.halamansatu .page1{
+    width: 50%; /* kolom kiri 50% */
+    display: flex; /* flexbox */
+    justify-content: center; /* center horizontal */
+    align-items: center; /* center vertical */
+}
+
+.halamansatu .page1 img{
+    width: 450px; /* lebar gambar 450px */
+    height: auto; /* tinggi menyesuaikan proporsi */
+    border-radius: 20px; /* sudut 20px */
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.15); /* bayangan lembut */
+    animation: float 3s infinite ease-in-out; /* animasi melayang */
+}
+
+@keyframes float{
+    0%{ transform: translateY(0);}      /* posisi normal */
+    50%{ transform: translateY(-12px);} /* naik 12px */
+    100%{ transform: translateY(0);}    /* kembali ke posisi */
+}
+
+.halamansatu .page2{
+    width: 50%; /* kolom kanan 50% */
+    padding: 100px 50px; /* padding atas 100px, samping 50px */
+    font-size: 22px; /* ukuran teks 22px */
+    font-family: "Cormorant Garamond", serif; /* font klasik */
+    line-height: 1.7; /* tinggi baris 1.7 */
+    text-align: justify; /* teks rata kiri-kanan */
+}
+
+/* PRODUK */
+.halaman-produk{
+    width: 100%; /* full width */
+    padding: 60px 60px 80px; /* top 60px, side 60px, bottom 80px */
+    background-color: #ffffff; /* warna putih */
+    text-align: center; /* teks tengah */
+}
+
+.halaman-produk h2{
+    font-size: 42px; /* besar judul 42px */
+    margin-bottom: 30px; /* jarak bawah 30px */
+    color: #b23232; /* warna merah tua */
+    font-weight: 600; /* tebal */
+    font-family: "Playfair Display", serif; /* font elegan */
+}
+
+/* PRODUCT CARDS */
+.produk-container{
+    display: flex; /* menata card sejajar */
+    justify-content: center; /* berada di tengah */
+    gap: 35px; /* jarak antar kartu 35px */
+    flex-wrap: wrap; /* otomatis turun jika penuh */
+}
+
+.produk-card{
+    background-color: #fff2ee; /* warna latar card */
+    padding: 25px; /* ruang dalam 25px */
+    width: 260px; /* lebar kartu 260px */
+    border-radius: 22px; /* lengkungan 22px */
+    text-align
+    box-shadow: 0 8px 20px rgba(0,0,0,0.09); /* bayangan lembut */
+    border: 1px solid #ffd9d0; /* garis pinggir 1px warna peach */
+    transition: .35s ease; /* animasi hover */
+}
+
+.produk-card:hover{
+    transform: translateY(-10px); /* bergerak naik 10px saat hover */
+    box-shadow: 0 14px 28px rgba(0,0,0,0.12); /* bayangan lebih tebal */
+    background-color: #ffe9e3; /* warna lebih terang saat hover */
+}
+
+.produk-card img{
+    width: 230px; /* lebar gambar 230px */
+    border-radius: 16px; /* sudut 16px */
+    margin-bottom: 15px; /* jarak bawah 15px */
+}
+
+.produk-card h3{
+    font-size: 20px; /* ukuran teks 20px */
+    color: #3b1f0e; /* warna coklat gelap */
+    font-family: "Playfair Display", serif; /* font elegan */
+}
+
+/* ABOUT US */
+.halamandua{
+    width: 100%; /* penuh */
+    min-height: 480px; /* tinggi minimal 480px */
+    background-color: #ffe0b2; /* warna peach soft */
+    padding: 60px 80px; /* atas-bawah 60px, samping 80px */
+    text-align: justify; /* rata kiri-kanan */
+    font-size: 22px; /* ukuran teks 22px */
+    font-family: "Cormorant Garamond", serif; /* font klasik */
+    line-height: 1.8; /* spasi baris 1.8 */
+    display: flex; /* dua kolom */
+    gap: 40px; /* jarak antar kolom 40px */
+}
+
+.halamandua .page1{
+    width: 45%; /* kolom kiri 45% */
+    display: flex;
+    justify-content: center; /* center horizontal */
+    align-items: center; /* center vertical */
+}
+
+.halamandua .page1 img{
+    width: 420px; /* lebar gambar 420px */
+    border-radius: 20px; /* sudut 20px */
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15); /* bayangan */
+    animation: float 3s infinite ease-in-out; /* animasi melayang */
+}
+
+.halamandua .page2{
+    width: 55%; /* kolom kanan 55% */
+}
+
+/* ORDER NOW SECTION */
+.order-container {
+    display: flex; /* layout horizontal */
+    align-items: flex-start; /* mulai dari atas */
+    gap: 40px; /* jarak antar elemen */
+    width: 100%; /* penuh */
+    padding: 20px 0; /* padding atas-bawah 20px */
+}
+
+.order-img img {
+    width: 160px; /* gambar 160px */
+    height: auto; /* proporsional */
+    display: block; /* gambar dianggap blok */
+    border-radius: 12px; /* sudut lembut 12px */
+    box-shadow: 0 5px 15px rgba(97, 38, 38, 0.15); /* bayangan lembut */
+}
+
+.order-content {
+    flex: 1; /* mengambil sisa ruang */
+}
+
+.order-text {
+    font-size: 22px; /* teks 22px */
+    margin-bottom: 25px; /* jarak bawah 25px */
+    color: #612626; /* coklat merah gelap */
+    font-family: "Playfair Display", serif;
+    line-height: 1.6; /* spasi baris 1.6 */
+}
+
+/* PAYMENT BOX */
+.halamanpayment.merged {
+    margin-top: 20px; /* jarak atas 20px */
+    padding: 25px; /* ruang dalam 25px */
+    background: #ffe6f0; /* warna pink lembut */
+    border-radius: 18px; /* sudut 18px */
+    box-shadow: 0 8px 18px rgba(150, 80, 100, 0.15); /* bayangan */
+}
+
+.halamanpayment.merged h2 {
+    text-align: center; /* rata tengah */
+    font-family: "Playfair Display", serif; /* font elegan */
+    font-size: 26px; /* ukuran teks 26px */
+    margin-bottom: 18px; /* jarak bawah 18px */
+    color: #612626; /* warna merah gelap */
+}
+
+.payment-box {
+    display: flex; /* kolom */
+    flex-direction: column; /* vertikal */
+    gap: 15px; /* jarak antar input 15px */
+}
+
+.payment-box select, .payment-box input, .payment-box textarea {
+    padding: 12px 14px; /* ruang dalam 12-14px */
+    border-radius: 12px; /* sudut 12px */
+    border: 1px solid #d9b3b8; /* garis pink muda */
+    font-size: 16px; /* teks 16px */
+    background: #fff; /* latar putih */
+    transition: 0.3s ease; /* transisi fokus */
+    font-family: "Poppins", sans-serif;
+}
+
+.payment-box select:focus, .payment-box input:focus, .payment-box textarea:focus {
+    border-color: #b3546a; /* berubah pink tua */
+    box-shadow: 0 0 5px rgba(179, 84, 106, 0.4); /* cahaya fokus */
+    outline: none; /* hilangkan garis default */
+}
+
+/* BUTTON */
+.payment-box button {
+    background: #b3546a; /* warna merah pink */
+    color: white; /* teks putih */
+    padding: 12px 22px; /* ruang dalam tombol */
+    border-radius: 12px; /* sudut 12px */
+    border: none; /* tanpa border */
+    cursor: pointer; /* pointer tangan */
+    font-size: 17px; /* teks 17px */
+    font-weight: 600; /* tebal */
+    font-family: "Poppins", sans-serif;
+    transition: 0.3s ease; /* animasi hover */
+}
+
+.payment-box button:hover {
+    background: #8d4253; /* warna lebih gelap */
+    transform: translateY(-2px); /* naik 2px */
+}
+
+/* TOTAL RESULT */
+.hasil p {
+    font-size: 20px; /* teks 20px */
+    font-weight: 600; /* tebal */
+    color: #612626; /* warna coklat merah */
+    margin-top: 5px; /* jarak atas 5px */
+}
+
+/* CONTACT */
+.halamanempat{
+    width: 100%; /* penuh */
+    min-height: 250px; /* tinggi minimal 250px */
+    background-color: #ffeade; /* warna peach */
+    padding: 60px 80px; /* ruang dalam */
+    font-size: 24px; /* teks besar 24px */
+    text-align: center; /* rata tengah */
+    font-family: "Playfair Display", serif; /* font elegan */
+    color: #5a2b2b; /* coklat gelap */
+}
+
+.icon-small{
+    width: 32px; /* ikon 32px */
+    height: 32px; /* tinggi 32px */
+    border-radius: 50%; /* bulat sempurna */
+    object-fit: cover; /* gambar tidak distorsi */
+    vertical-align: middle; /* sejajar teks */
+    margin-right: 10px; /* jarak kanan 10px */
+    background-color: white; /* latar putih */
+    padding: 5px; /* ruang dalam 5px */
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15); /* bayangan lembut */
+}
